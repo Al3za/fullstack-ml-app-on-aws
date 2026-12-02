@@ -1,4 +1,4 @@
-# # Realizziamo una funzione Python indipendente da AWS, così possiamo verificarla localmente prima di introdurre il formato richiesto dal container SageMaker.
+# # Realizziamo una funzione Python indipendente da AWS, così possiamo verificare l'inferenza sulla nostra pipeline compressa con joblib, prima fare lo stesso test sul modello caricato da s3
 
 import json
 from pathlib import Path
