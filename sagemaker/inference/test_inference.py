@@ -20,8 +20,11 @@ DATASET_PATH = (
     / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
 )
 
-# Questo carica la pipeline e la soglia ottimizzata 0.35.
-MODEL_DIR = PROJECT_ROOT / "ml" / "models" / "artifacts"
+# Qui si carica la pipeline e la soglia ottimizzata 0.35. (cambia il path MODEL_DIR = PROJECT_ROOT / "ml" / "models" / "cloud_artifacts") per testare inferenza sugli artefatti scaricati da s3 dopo aver allenato il modello in cloud
+# MODEL_DIR = PROJECT_ROOT / "ml" / "models" / "artifacts" (test inferenza verso del modello compresso con joblib in locale)
+MODEL_DIR = PROJECT_ROOT / "ml" / "models" / "cloud_artifacts" # (test inferenza verso del modello compresso scaricato da s3 dopo il training su cloud)
+
+print("Model directory:", MODEL_DIR)
 
 model_artifacts = model_fn(str(MODEL_DIR))
 

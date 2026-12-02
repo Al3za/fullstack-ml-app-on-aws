@@ -51,5 +51,7 @@ crash.*.log
 
 run_training
 
+ml/models/cloud_artifacts/
+
 # Terraform lock file
 # DO NOT ignore .terraform.lock.hcl
